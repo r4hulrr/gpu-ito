@@ -1,2 +1,3 @@
 # gpu-ito
-![v1 block diagram](docs/v1.svg)
+
+A small GPU I'm building from scratch for my Arty A7-100T FPGA, with my own instruction set.
